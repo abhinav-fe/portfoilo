@@ -1,0 +1,827 @@
+{
+  "description": "Knowledge graph connecting Abhinav's profile, skills, employers, projects, technologies and evidence-backed outcomes. Edges describe only relationships supported by the portfolio source material.",
+  "nodes": [
+    {
+      "id": "abhinav",
+      "type": "person",
+      "label": "Abhinav Kumar"
+    },
+    {
+      "id": "salesforce",
+      "type": "company",
+      "label": "Salesforce"
+    },
+    {
+      "id": "thoughtworks",
+      "type": "company",
+      "label": "Thoughtworks"
+    },
+    {
+      "id": "pegasystems",
+      "type": "company",
+      "label": "PegaSystems"
+    },
+    {
+      "id": "techmahindra",
+      "type": "company",
+      "label": "Tech Mahindra"
+    },
+    {
+      "id": "enterprise-marketplace",
+      "type": "project",
+      "label": "Internal Enterprise Software Marketplace"
+    },
+    {
+      "id": "skill-react-js",
+      "type": "technology_or_practice",
+      "label": "React.js"
+    },
+    {
+      "id": "skill-javascript",
+      "type": "technology_or_practice",
+      "label": "JavaScript"
+    },
+    {
+      "id": "skill-html5",
+      "type": "technology_or_practice",
+      "label": "HTML5"
+    },
+    {
+      "id": "skill-css3",
+      "type": "technology_or_practice",
+      "label": "CSS3"
+    },
+    {
+      "id": "skill-sass",
+      "type": "technology_or_practice",
+      "label": "SASS"
+    },
+    {
+      "id": "skill-bootstrap",
+      "type": "technology_or_practice",
+      "label": "Bootstrap"
+    },
+    {
+      "id": "skill-node-js",
+      "type": "technology_or_practice",
+      "label": "Node.js"
+    },
+    {
+      "id": "skill-express-js",
+      "type": "technology_or_practice",
+      "label": "Express.js"
+    },
+    {
+      "id": "skill-rest-apis",
+      "type": "technology_or_practice",
+      "label": "REST APIs"
+    },
+    {
+      "id": "pega-design-system",
+      "type": "project",
+      "label": "Enterprise Design System & React Component Library"
+    },
+    {
+      "id": "skill-typescript",
+      "type": "technology_or_practice",
+      "label": "TypeScript"
+    },
+    {
+      "id": "skill-redux",
+      "type": "technology_or_practice",
+      "label": "Redux"
+    },
+    {
+      "id": "skill-styled-components",
+      "type": "technology_or_practice",
+      "label": "Styled Components"
+    },
+    {
+      "id": "skill-jest",
+      "type": "technology_or_practice",
+      "label": "Jest"
+    },
+    {
+      "id": "skill-enzyme",
+      "type": "technology_or_practice",
+      "label": "Enzyme"
+    },
+    {
+      "id": "skill-webpack",
+      "type": "technology_or_practice",
+      "label": "Webpack"
+    },
+    {
+      "id": "skill-babel",
+      "type": "technology_or_practice",
+      "label": "Babel"
+    },
+    {
+      "id": "skill-jenkins",
+      "type": "technology_or_practice",
+      "label": "Jenkins"
+    },
+    {
+      "id": "skill-tdd-bdd",
+      "type": "technology_or_practice",
+      "label": "TDD/BDD"
+    },
+    {
+      "id": "skill-wcag",
+      "type": "technology_or_practice",
+      "label": "WCAG"
+    },
+    {
+      "id": "fuel-mobility",
+      "type": "project",
+      "label": "Fuel Mobility & Digital Loyalty Ecosystem"
+    },
+    {
+      "id": "skill-react-native",
+      "type": "technology_or_practice",
+      "label": "React Native"
+    },
+    {
+      "id": "skill-aws-lambda",
+      "type": "technology_or_practice",
+      "label": "AWS Lambda"
+    },
+    {
+      "id": "skill-micro-frontends",
+      "type": "technology_or_practice",
+      "label": "Micro Frontends"
+    },
+    {
+      "id": "skill-bff",
+      "type": "technology_or_practice",
+      "label": "BFF"
+    },
+    {
+      "id": "skill-ci-cd",
+      "type": "technology_or_practice",
+      "label": "CI/CD"
+    },
+    {
+      "id": "catalyst",
+      "type": "project",
+      "label": "Catalyst – Enterprise Application Starter Kits"
+    },
+    {
+      "id": "skill-exact-implementation-stack-to-confirm",
+      "type": "technology_or_practice",
+      "label": "Exact implementation stack to confirm"
+    },
+    {
+      "id": "skill-web-and-mobile-starter-kit-concepts",
+      "type": "technology_or_practice",
+      "label": "Web and mobile starter-kit concepts"
+    },
+    {
+      "id": "skill-standardized-configurations",
+      "type": "technology_or_practice",
+      "label": "Standardized configurations"
+    },
+    {
+      "id": "skill-reusable-project-structures",
+      "type": "technology_or_practice",
+      "label": "Reusable project structures"
+    },
+    {
+      "id": "skill-industry-workflow-patterns",
+      "type": "technology_or_practice",
+      "label": "Industry workflow patterns"
+    },
+    {
+      "id": "investment-platform",
+      "type": "project",
+      "label": "Investment Research & Fund Analytics Platform"
+    },
+    {
+      "id": "skill-charting---ingestion-stack-to-confirm",
+      "type": "technology_or_practice",
+      "label": "Charting / ingestion stack to confirm"
+    },
+    {
+      "id": "sf-design-system",
+      "type": "project",
+      "label": "Enterprise Design System Modernization"
+    },
+    {
+      "id": "skill-css",
+      "type": "technology_or_practice",
+      "label": "CSS"
+    },
+    {
+      "id": "skill-html",
+      "type": "technology_or_practice",
+      "label": "HTML"
+    },
+    {
+      "id": "skill-web-components",
+      "type": "technology_or_practice",
+      "label": "Web Components"
+    },
+    {
+      "id": "skill-react",
+      "type": "technology_or_practice",
+      "label": "React"
+    },
+    {
+      "id": "skill-css-design-tokens",
+      "type": "technology_or_practice",
+      "label": "CSS design tokens"
+    },
+    {
+      "id": "skill-angular-8",
+      "type": "technology_or_practice",
+      "label": "Angular 8"
+    },
+    {
+      "id": "skill-restful-apis",
+      "type": "technology_or_practice",
+      "label": "RESTful APIs"
+    },
+    {
+      "id": "skill-component-based-architecture",
+      "type": "technology_or_practice",
+      "label": "Component-based Architecture"
+    },
+    {
+      "id": "skill-scalable-architecture",
+      "type": "technology_or_practice",
+      "label": "Scalable Architecture"
+    },
+    {
+      "id": "skill-design-patterns",
+      "type": "technology_or_practice",
+      "label": "Design Patterns"
+    },
+    {
+      "id": "skill-system-design",
+      "type": "technology_or_practice",
+      "label": "System Design"
+    },
+    {
+      "id": "skill-tdd",
+      "type": "technology_or_practice",
+      "label": "TDD"
+    },
+    {
+      "id": "skill-bdd",
+      "type": "technology_or_practice",
+      "label": "BDD"
+    },
+    {
+      "id": "skill-unit-testing",
+      "type": "technology_or_practice",
+      "label": "Unit Testing"
+    },
+    {
+      "id": "skill-integration-testing",
+      "type": "technology_or_practice",
+      "label": "Integration Testing"
+    },
+    {
+      "id": "skill-figma",
+      "type": "technology_or_practice",
+      "label": "Figma"
+    },
+    {
+      "id": "skill-design-systems",
+      "type": "technology_or_practice",
+      "label": "Design Systems"
+    },
+    {
+      "id": "skill-llm-ai-integration",
+      "type": "technology_or_practice",
+      "label": "LLM/AI Integration"
+    },
+    {
+      "id": "skill-wcag-accessibility",
+      "type": "technology_or_practice",
+      "label": "WCAG Accessibility"
+    },
+    {
+      "id": "skill-responsive-design",
+      "type": "technology_or_practice",
+      "label": "Responsive Design"
+    },
+    {
+      "id": "skill-agile-scrum",
+      "type": "technology_or_practice",
+      "label": "Agile/Scrum"
+    }
+  ],
+  "edges": [
+    {
+      "from": "abhinav",
+      "to": "salesforce",
+      "relation": "works_at"
+    },
+    {
+      "from": "abhinav",
+      "to": "thoughtworks",
+      "relation": "worked_at"
+    },
+    {
+      "from": "abhinav",
+      "to": "pegasystems",
+      "relation": "worked_at"
+    },
+    {
+      "from": "abhinav",
+      "to": "techmahindra",
+      "relation": "worked_at"
+    },
+    {
+      "from": "techmahindra",
+      "to": "enterprise-marketplace",
+      "relation": "includes_project"
+    },
+    {
+      "from": "abhinav",
+      "to": "enterprise-marketplace",
+      "relation": "contributed_to"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-react-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-javascript",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-html5",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-css3",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-sass",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-bootstrap",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-node-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-express-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "enterprise-marketplace",
+      "to": "skill-rest-apis",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pegasystems",
+      "to": "pega-design-system",
+      "relation": "includes_project"
+    },
+    {
+      "from": "abhinav",
+      "to": "pega-design-system",
+      "relation": "contributed_to"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-react-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-typescript",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-redux",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-styled-components",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-jest",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-enzyme",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-webpack",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-babel",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-jenkins",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-tdd-bdd",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "pega-design-system",
+      "to": "skill-wcag",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "thoughtworks",
+      "to": "fuel-mobility",
+      "relation": "includes_project"
+    },
+    {
+      "from": "abhinav",
+      "to": "fuel-mobility",
+      "relation": "contributed_to"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-react-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-react-native",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-node-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-aws-lambda",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-micro-frontends",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-bff",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-rest-apis",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-tdd-bdd",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-ci-cd",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "fuel-mobility",
+      "to": "skill-wcag",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "thoughtworks",
+      "to": "catalyst",
+      "relation": "includes_project"
+    },
+    {
+      "from": "abhinav",
+      "to": "catalyst",
+      "relation": "contributed_to"
+    },
+    {
+      "from": "catalyst",
+      "to": "skill-exact-implementation-stack-to-confirm",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "catalyst",
+      "to": "skill-web-and-mobile-starter-kit-concepts",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "catalyst",
+      "to": "skill-standardized-configurations",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "catalyst",
+      "to": "skill-reusable-project-structures",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "catalyst",
+      "to": "skill-industry-workflow-patterns",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "thoughtworks",
+      "to": "investment-platform",
+      "relation": "includes_project"
+    },
+    {
+      "from": "abhinav",
+      "to": "investment-platform",
+      "relation": "contributed_to"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-react-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-react-native",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-node-js",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-aws-lambda",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-micro-frontends",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-bff",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-rest-apis",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "investment-platform",
+      "to": "skill-charting---ingestion-stack-to-confirm",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "salesforce",
+      "to": "sf-design-system",
+      "relation": "includes_project"
+    },
+    {
+      "from": "abhinav",
+      "to": "sf-design-system",
+      "relation": "contributed_to"
+    },
+    {
+      "from": "sf-design-system",
+      "to": "skill-css",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "sf-design-system",
+      "to": "skill-javascript",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "sf-design-system",
+      "to": "skill-html",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "sf-design-system",
+      "to": "skill-web-components",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "sf-design-system",
+      "to": "skill-react",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "sf-design-system",
+      "to": "skill-css-design-tokens",
+      "relation": "uses_or_involves"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-react-js",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-react-native",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-typescript",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-javascript",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-redux",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-styled-components",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-html5",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-css3",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-sass",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-bootstrap",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-angular-8",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-node-js",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-express-js",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-aws-lambda",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-restful-apis",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-bff",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-micro-frontends",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-component-based-architecture",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-scalable-architecture",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-design-patterns",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-system-design",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-tdd",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-bdd",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-jest",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-enzyme",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-unit-testing",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-integration-testing",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-ci-cd",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-figma",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-design-systems",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-llm-ai-integration",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-webpack",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-babel",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-jenkins",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-wcag-accessibility",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-responsive-design",
+      "relation": "has_skill"
+    },
+    {
+      "from": "abhinav",
+      "to": "skill-agile-scrum",
+      "relation": "has_skill"
+    }
+  ]
+}

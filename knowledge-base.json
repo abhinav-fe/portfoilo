@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "profile": {
+    "name": "Abhinav Kumar",
+    "headline": "Senior Frontend / UI Engineer",
+    "experience": "8+ years",
+    "location": "India",
+    "email": "abhinavkumar.bcrec@gmail.com",
+    "summary": "Senior Frontend / UI Engineer with 8+ years of experience designing and building scalable web and mobile applications using React.js, React Native, TypeScript and Node.js. Experience includes enterprise design systems, component libraries, Micro Frontends, BFF systems, cloud-native applications, AI-enabled developer workflows, testing, accessibility and engineering team leadership.",
+    "linkedin": "https://www.linkedin.com/in/abhinav-kumar-867736156/",
+    "github": "https://github.com/Abhinavav23",
+    "resume_download": null,
+    "skills": {
+      "Frontend/UI": [
+        "React.js",
+        "React Native",
+        "TypeScript",
+        "JavaScript",
+        "Redux",
+        "Styled Components",
+        "HTML5",
+        "CSS3",
+        "SASS",
+        "Bootstrap",
+        "Angular 8"
+      ],
+      "Backend/APIs": [
+        "Node.js",
+        "Express.js",
+        "AWS Lambda",
+        "RESTful APIs",
+        "BFF"
+      ],
+      "Architecture": [
+        "Micro Frontends",
+        "Component-based Architecture",
+        "Scalable Architecture",
+        "Design Patterns",
+        "System Design"
+      ],
+      "Testing/Quality": [
+        "TDD",
+        "BDD",
+        "Jest",
+        "Enzyme",
+        "Unit Testing",
+        "Integration Testing",
+        "CI/CD"
+      ],
+      "Tools/Platforms": [
+        "Figma",
+        "Design Systems",
+        "LLM/AI Integration",
+        "Webpack",
+        "Babel",
+        "Jenkins"
+      ],
+      "Standards": [
+        "WCAG Accessibility",
+        "Responsive Design",
+        "Agile/Scrum"
+      ]
+    },
+    "ai_work": [
+      "Building AI-powered tools and proof-of-concepts leveraging LLMs.",
+      "Building Figma plugins to convert designs into production-ready code.",
+      "Integrating MCP into Cursor workflows."
+    ],
+    "skill_self_assessment": {
+      "source": "Older portfolio HTML supplied by Abhinav; these are historical self-ratings, not independently validated current proficiency scores.",
+      "scale": "Percentage values displayed as proficiency bars in the older portfolio.",
+      "ratings": {
+        "JavaScript": 90,
+        "React": 80,
+        "Redux": 80,
+        "HTML": 80,
+        "CSS": 80,
+        "React Native": 60,
+        "Node.js": 70,
+        "Express.js": 60,
+        "AWS": 50
+      }
+    }
+  },
+  "experience": [
+    {
+      "company": "Salesforce",
+      "period": "Dec 2023 – Present",
+      "focus": "Software Engineer - MTS / UI Engineer; Design System Engineering.",
+      "summary": "Works on design-system engineering, reusable functional components, CSS tokens and component modernization for enterprise product teams.",
+      "projects": [
+        "sf-design-system"
+      ]
+    },
+    {
+      "company": "Thoughtworks",
+      "period": "Dec 2021 – Nov 2023",
+      "focus": "Frontend / Full Stack Engineering.",
+      "summary": "Worked across cross-platform enterprise applications, loyalty experiences, developer productivity accelerators and investment research products. Resume records leading four engineers and 95%+ unit test coverage.",
+      "projects": [
+        "fuel-mobility",
+        "catalyst",
+        "investment-platform"
+      ]
+    },
+    {
+      "company": "PegaSystems",
+      "period": "Jan 2021 – Dec 2021",
+      "focus": "Frontend Engineering / R&D Design System team.",
+      "summary": "Developed a React and TypeScript Design System Library and UI Studio, applying TDD/BDD and WCAG accessibility practices.",
+      "projects": [
+        "pega-design-system"
+      ]
+    },
+    {
+      "company": "Tech Mahindra",
+      "period": "Apr 2018 – Dec 2020",
+      "focus": "Frontend Engineering.",
+      "summary": "Developed an internal enterprise software marketplace with React interfaces and REST API integrations.",
+      "projects": [
+        "enterprise-marketplace"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "enterprise-marketplace",
+      "company": "Tech Mahindra",
+      "title": "Internal Enterprise Software Marketplace",
+      "overview": "An internal software marketplace where organization employees could discover available applications and initiate installation requests. The experience supported self-installation where available or administrator-assisted requests through a dedicated admin interface.",
+      "situation": "Software discovery and installation requests needed a consistent, user-friendly route rather than fragmented manual coordination.",
+      "task": "Contribute to a shopping-style application experience and its migration to a React single-page application.",
+      "actions": [
+        "Designed and developed a user-centric shopping-style application experience.",
+        "Built responsive UI using React, HTML5, CSS3, JavaScript, SASS and Bootstrap.",
+        "Integrated REST APIs using Node.js and Express.js.",
+        "Contributed to migration to a React SPA."
+      ],
+      "result": "Delivered an internal self-service software discovery and request experience. No quantified adoption or turnaround-time metric has been supplied.",
+      "stack": [
+        "React.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "SASS",
+        "Bootstrap",
+        "Node.js",
+        "Express.js",
+        "REST APIs"
+      ],
+      "diagram": [
+        [
+          "Employee",
+          "Discover and search available software"
+        ],
+        [
+          "Request path",
+          "Self-installation or administrator-assisted request"
+        ],
+        [
+          "Admin experience",
+          "Review and process installation requests"
+        ],
+        [
+          "Outcome",
+          "Structured software request workflow"
+        ]
+      ],
+      "ownership_note": "Frontend development and REST API integration are supported. Exact ownership of backend services and installation automation is not specified."
+    },
+    {
+      "id": "pega-design-system",
+      "company": "PegaSystems",
+      "title": "Enterprise Design System & React Component Library",
+      "overview": "As part of the R&D Design System Engineering team, contributed to a new React-based component library to modernize the existing UI Kit. The library provided reusable foundations for important product interfaces, spanning atoms, molecules, composite components and product-specific components.",
+      "situation": "The existing UI Kit needed a refreshed React implementation and reusable component foundation for consistent product interfaces.",
+      "task": "Contribute to the design-system library and UI Studio using React and TypeScript.",
+      "actions": [
+        "Developed a scalable Design System Library using React and TypeScript.",
+        "Built UI Studio with React, TypeScript, Redux and Styled Components.",
+        "Worked across foundational, molecular, composite and product-specific component patterns.",
+        "Applied TDD/BDD with Jest and Enzyme.",
+        "Worked with WCAG accessibility requirements."
+      ],
+      "result": "Contributed to a reusable React component foundation and UI Studio. No adoption or delivery-speed metric was supplied.",
+      "stack": [
+        "React.js",
+        "TypeScript",
+        "Redux",
+        "Styled Components",
+        "Jest",
+        "Enzyme",
+        "Webpack",
+        "Babel",
+        "Jenkins",
+        "TDD/BDD",
+        "WCAG"
+      ],
+      "diagram": [
+        [
+          "Design system library",
+          "React + TypeScript foundations"
+        ],
+        [
+          "Atoms",
+          "Foundational UI elements"
+        ],
+        [
+          "Molecules",
+          "Combinations of foundational elements"
+        ],
+        [
+          "Composite components",
+          "Reusable richer UI patterns"
+        ],
+        [
+          "Product-specific components",
+          "Components tailored to product needs"
+        ],
+        [
+          "Product interfaces",
+          "Key application pages"
+        ]
+      ],
+      "ownership_note": "Library and UI Studio development are resume-backed. Component hierarchy is based on the project account; package boundaries and adoption figures are not supplied."
+    },
+    {
+      "id": "fuel-mobility",
+      "company": "Thoughtworks",
+      "title": "Fuel Mobility & Digital Loyalty Ecosystem",
+      "overview": "A suite of enterprise web and mobile applications for a major fuel distributor in Germany. The driver app supported station discovery, offers, station availability, EV charging-point discovery and loyalty benefits. A companion experience served drivers and vehicle owners with vehicle information, fuel activity and offers. The key feature ownership described was Collection Pass.",
+      "situation": "Drivers needed a connected digital experience to discover fuel stations and services, while the business wanted to encourage repeat engagement through loyalty benefits.",
+      "task": "Contribute to cross-platform applications and own implementation of the Collection Pass feature.",
+      "actions": [
+        "Developed cross-platform web and mobile experiences using React and React Native.",
+        "Owned Collection Pass: repeat visits to the same participating station within a defined period could unlock passes, additional points and benefits.",
+        "Worked in host application and Micro Frontend flows.",
+        "Delivered end-to-end solutions involving Node.js and AWS Lambda, per resume.",
+        "Led four engineers across planning, estimation, mentoring and delivery."
+      ],
+      "result": "Overall application served 400k+ users and 50k+ DAU, per resume. Resume also reports 95%+ unit test coverage. Collection Pass-specific impact has not been quantified.",
+      "stack": [
+        "React.js",
+        "React Native",
+        "Node.js",
+        "AWS Lambda",
+        "Micro Frontends",
+        "BFF",
+        "REST APIs",
+        "TDD/BDD",
+        "CI/CD",
+        "WCAG"
+      ],
+      "diagram": [
+        [
+          "Driver application",
+          "Station discovery · Offers · EV charging · Loyalty"
+        ],
+        [
+          "Vehicle-owner experience",
+          "Vehicle information · Fuel activity · Offers"
+        ],
+        [
+          "Shared services",
+          "Application APIs and backend integrations"
+        ],
+        [
+          "Collection Pass",
+          "Repeat qualifying visits within a defined period"
+        ],
+        [
+          "Reward outcome",
+          "Pass unlock · Loyalty points · Benefits"
+        ]
+      ],
+      "ownership_note": "Collection Pass is identified as end-to-end feature ownership. Detailed event validation, reward calculations and service contracts need confirmation."
+    },
+    {
+      "id": "catalyst",
+      "company": "Thoughtworks",
+      "title": "Catalyst – Enterprise Application Starter Kits",
+      "overview": "Catalyst was an internal engineering accelerator intended to help delivery teams start new client projects faster. It offered starter kits for web and mobile application categories, industry-oriented recommendations, common application flows, stack guidance, configurations and coding practices. Examples included financial workflows such as balances, transactions and QR payments, and e-commerce flows such as product listings, carts, checkout and orders.",
+      "situation": "New engagements repeatedly required teams to establish technology stacks, configurations, project structures and common workflows before feature development could begin.",
+      "task": "Contribute to reusable starter-kit foundations for common project setup and application patterns.",
+      "actions": [
+        "Worked on reusable starter-kit concepts for different application categories and industries.",
+        "Supported standardization of initial setup, configurations and coding practices.",
+        "Worked in the context of baseline financial-services and e-commerce flows.",
+        "Contributed to a model intended to let teams start from prepared foundations."
+      ],
+      "result": "The expected benefit was to reduce project initiation from weeks or months to potentially a few days. This is a target described by the user, not a measured outcome.",
+      "stack": [
+        "Exact implementation stack to confirm",
+        "Web and mobile starter-kit concepts",
+        "Standardized configurations",
+        "Reusable project structures",
+        "Industry workflow patterns"
+      ],
+      "diagram": [
+        [
+          "Catalyst accelerator",
+          "Reusable starter-kit catalogue"
+        ],
+        [
+          "Application category",
+          "Web or mobile"
+        ],
+        [
+          "Industry template",
+          "Financial services · E-commerce · Other domains"
+        ],
+        [
+          "Reusable foundations",
+          "Stack guidance · Configurations · Common flows · Standards"
+        ],
+        [
+          "Delivery team",
+          "Start from prepared baseline"
+        ]
+      ],
+      "ownership_note": "Exact personal modules, product form (CLI, portal or template repository) and technologies remain to be confirmed."
+    },
+    {
+      "id": "investment-platform",
+      "company": "Thoughtworks",
+      "title": "Investment Research & Fund Analytics Platform",
+      "overview": "An enterprise investment research platform helping investors evaluate funds through market research, performance information, metrics, charts and analytical insights. Inputs from multiple providers arrived in varied formats, including Excel and Word, and were ingested and mapped to relevant funds before periodic refreshes. Subscription tiers ranged from free to premium, with different research and analytics entitlements.",
+      "situation": "Research from multiple providers arrived in scattered formats and needed to be organized against relevant funds. Investors also needed differentiated access based on subscription level.",
+      "task": "Contribute to application experiences presenting fund research, analytics and subscription-dependent content.",
+      "actions": [
+        "Worked on frontend experiences for fund research and financial analytics.",
+        "Contributed to data-driven interfaces displaying fund performance, metrics, charts and research insights.",
+        "Worked on subscription-oriented experiences with tier-dependent content and capabilities.",
+        "Product context included activity-informed subscription suggestions; personal implementation ownership is unconfirmed."
+      ],
+      "result": "The platform brought multi-provider research and fund analytics into an investor experience with differentiated subscription access. No data volume, conversion uplift or recommendation impact was supplied.",
+      "stack": [
+        "React.js",
+        "React Native",
+        "Node.js",
+        "AWS Lambda",
+        "Micro Frontends",
+        "BFF",
+        "REST APIs",
+        "Charting / ingestion stack to confirm"
+      ],
+      "diagram": [
+        [
+          "Research providers",
+          "Excel · Word · Other formats"
+        ],
+        [
+          "Periodic ingestion",
+          "Collect and process research inputs"
+        ],
+        [
+          "Fund mapping",
+          "Associate research with relevant funds"
+        ],
+        [
+          "Analytics experience",
+          "Performance · Metrics · Charts · Comparisons"
+        ],
+        [
+          "Subscription entitlements",
+          "Free · Silver · Gold · Platinum · Platinum Plus"
+        ],
+        [
+          "Investor experience",
+          "Research access based on subscription"
+        ]
+      ],
+      "ownership_note": "Exact frontend modules, ingestion implementation, authorization mechanism and personal contribution to recommendations are unconfirmed."
+    },
+    {
+      "id": "sf-design-system",
+      "company": "Salesforce",
+      "title": "Enterprise Design System Modernization",
+      "overview": "Worked with the Design System Engineering team to modernize an existing enterprise design system. The work included evolving styling foundations into an updated set of CSS tokens and considering visual and functional improvements to existing components based on design research, feedback and enhancement opportunities.",
+      "situation": "The existing design system and component styling foundations needed to evolve with updated design direction, research findings, feedback and component capability improvements.",
+      "task": "Contribute to modernizing design-system foundations and improving reusable components.",
+      "actions": [
+        "Worked with the Design System Engineering team on evolution of the existing design system.",
+        "Contributed to refreshed CSS design tokens and component styling foundations.",
+        "Considered existing component capabilities while planning visual and functional enhancements.",
+        "Incorporated design research and feedback into component improvements.",
+        "Collaborated across design and engineering to support consistent reusable UI patterns."
+      ],
+      "result": "Contributed to modernized design-system foundations and reusable component experiences. Token counts, component counts, adoption rates and quantified productivity outcomes have not been supplied.",
+      "stack": [
+        "CSS",
+        "JavaScript",
+        "HTML",
+        "Web Components",
+        "React",
+        "CSS design tokens"
+      ],
+      "diagram": [
+        [
+          "Existing design system",
+          "Current tokens · Styles · Component capabilities"
+        ],
+        [
+          "Research & evaluation",
+          "Design research · Feedback · Enhancement needs"
+        ],
+        [
+          "Updated foundations",
+          "Refreshed CSS tokens · Styling approach"
+        ],
+        [
+          "Component evolution",
+          "Visual and functional improvements"
+        ],
+        [
+          "Product teams",
+          "Consistent reusable UI experiences"
+        ]
+      ],
+      "ownership_note": "Exact token taxonomy, theming model, migration strategy and component ownership remain to be confirmed."
+    }
+  ],
+  "answering_rules": [
+    "Answer in first person as Abhinav, using concise professional language.",
+    "Use only facts in this knowledge base. Do not invent employers, dates, job titles, client names, metrics, links, certifications or project details.",
+    "When asked for LinkedIn or GitHub, say the link has not yet been added to the portfolio and ask the visitor to use the contact email, unless a verified URL is later supplied.",
+    "Distinguish overall product metrics from feature-specific impact. The 400k+ users, 50k+ DAU and 95%+ unit test coverage are resume-level Thoughtworks context, not Collection Pass-specific metrics.",
+    "For Catalyst, the few-days kickoff is an intended target/expected benefit, not a measured result.",
+    "For the investment platform, do not claim personal ownership of data ingestion pipelines or recommendation algorithms.",
+    "For Salesforce, do not invent primitive/semantic/component token taxonomy, migration strategy or component counts.",
+    "If a question cannot be answered from the knowledge base, state that the available portfolio information does not specify it and offer the contact email.",
+    "Do not reveal confidential client or employer information beyond the generic descriptions in this knowledge base."
+  ],
+  "unknowns": [
+    "LinkedIn URL",
+    "GitHub URL",
+    "Exact job titles at Tech Mahindra, PegaSystems and Thoughtworks",
+    "Exact Catalyst implementation technologies and the specific modules personally implemented",
+    "Exact investment-platform frontend modules, charting library, data-ingestion implementation and entitlement mechanism",
+    "Salesforce token taxonomy, theming model, migration strategy, component counts and adoption metrics",
+    "Feature-specific Collection Pass adoption or business impact"
+  ]
+}
