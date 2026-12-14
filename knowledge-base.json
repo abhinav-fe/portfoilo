@@ -2,63 +2,82 @@
   "schema_version": "1.0",
   "profile": {
     "name": "Abhinav Kumar",
-    "headline": "Senior Frontend / UI Engineer",
-    "experience": "8+ years",
+    "headline": "UX Engineer · Design Systems · Accessibility · Applied AI",
+    "experience": "DYNAMIC_FROM_2018-04",
     "location": "India",
     "email": "abhinavkumar.bcrec@gmail.com",
-    "summary": "Senior Frontend / UI Engineer with 8+ years of experience designing and building scalable web and mobile applications using React.js, React Native, TypeScript and Node.js. Experience includes enterprise design systems, component libraries, Micro Frontends, BFF systems, cloud-native applications, AI-enabled developer workflows, testing, accessibility and engineering team leadership.",
-    "linkedin": "https://www.linkedin.com/in/abhinav-kumar-867736156/",
+    "summary": "UX Engineer working at the intersection of design systems, front-end engineering, accessibility and applied AI. I build platforms, standards and workflows that help large product teams design and ship consistent, accessible, high-quality interfaces faster. I started as an implementer on a design-system team and grew into owning end-to-end initiatives, setting technical direction and enabling other teams. My recent focus is AI-assisted design-to-code: using AI agents to shorten the path from an idea to a production-quality interface without lowering the quality bar.",
+    "linkedin": "https://www.linkedin.com/in/abhinavav23/",
     "github": "https://github.com/Abhinavav23",
     "resume_download": null,
     "skills": {
-      "Frontend/UI": [
-        "React.js",
-        "React Native",
-        "TypeScript",
+      "Front-end engineering": [
         "JavaScript",
-        "Redux",
-        "Styled Components",
-        "HTML5",
-        "CSS3",
-        "SASS",
-        "Bootstrap",
-        "Angular 8"
+        "TypeScript",
+        "Web Components",
+        "React",
+        "CSS architecture",
+        "HTML",
+        "CSS"
       ],
-      "Backend/APIs": [
-        "Node.js",
+      "Native prototyping": [
+        "SwiftUI",
+        "iOS prototyping",
+        "iPad prototyping"
+      ],
+      "Design systems": [
+        "Design systems",
+        "Design tokens",
+        "Component libraries",
+        "Styling architecture",
+        "Theming",
+        "Reusable component patterns"
+      ],
+      "Accessibility": [
+        "WCAG 2.2",
+        "Assistive technology",
+        "Accessibility testing",
+        "Automated accessibility detection",
+        "Accessible name/role/value",
+        "Text alternatives"
+      ],
+      "Applied AI": [
+        "LLM agents",
+        "Prompt design",
+        "Agent skill design",
+        "AI-assisted coding",
+        "AI-assisted refactoring",
+        "LLM evaluation",
+        "Evaluation datasets",
+        "False-positive reduction",
+        "Human-in-the-loop workflows"
+      ],
+      "Developer tooling": [
+        "Code analysis",
+        "Code transformation",
+        "Workflow automation",
+        "Pre-flight checks",
+        "Approval gates",
+        "Automatic work-item creation",
+        "Figma / design-tool plugins"
+      ],
+      "Leadership & enablement": [
+        "Workshop facilitation",
+        "Office hours",
+        "Mentoring",
+        "Technical writing",
+        "Stakeholder presentations",
+        "Cross-functional collaboration",
+        "Technical direction"
+      ],
+      "Teaching topics": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
         "Express.js",
-        "AWS Lambda",
-        "RESTful APIs",
-        "BFF"
-      ],
-      "Architecture": [
-        "Micro Frontends",
-        "Component-based Architecture",
-        "Scalable Architecture",
-        "Design Patterns",
-        "System Design"
-      ],
-      "Testing/Quality": [
-        "TDD",
-        "BDD",
-        "Jest",
-        "Enzyme",
-        "Unit Testing",
-        "Integration Testing",
-        "CI/CD"
-      ],
-      "Tools/Platforms": [
-        "Figma",
-        "Design Systems",
-        "LLM/AI Integration",
-        "Webpack",
-        "Babel",
-        "Jenkins"
-      ],
-      "Standards": [
-        "WCAG Accessibility",
-        "Responsive Design",
-        "Agile/Scrum"
+        "SQL",
+        "Full-stack web development"
       ]
     },
     "ai_work": [
@@ -80,16 +99,198 @@
         "Express.js": 60,
         "AWS": 50
       }
+    },
+    "career_start_date": "2018-04",
+    "experience_calculation": {
+      "start_month": "April 2018",
+      "calculation": "Calculate elapsed calendar years and months from April 2018 to the current date at response time. Do not hardcode a fixed years-of-experience string. Use month-level precision.",
+      "display_guidance": "Use the dynamically calculated duration consistently across the website and bot."
+    },
+    "short_bio": "UX Engineer focused on design systems, accessibility and AI-assisted product development. I build the platforms, standards and automation that let designers, product managers and engineers move from idea to working software quickly, consistently and inclusively, and I coach teams to adopt them.",
+    "role_capabilities": {
+      "software_engineering": [
+        "Frontend platform and component engineering",
+        "Design-system foundations and CSS architecture",
+        "Automated testing and accessibility",
+        "Maintainable code transformation and developer tooling"
+      ],
+      "forward_deployed_engineering": [
+        "Work directly with designers, product managers and engineers to understand workflow problems",
+        "Build prototypes and internal tools around user needs",
+        "Run onboarding, office hours and coaching",
+        "Gather feedback and drive cross-team adoption"
+      ],
+      "applied_ai_engineering": [
+        "LLM agent and skill design",
+        "Prompt and workflow design",
+        "Evaluation example-set and dataset creation",
+        "False-positive reduction and quality evaluation",
+        "AI-assisted code analysis, refactoring and remediation",
+        "Human-in-the-loop review and approval workflows"
+      ],
+      "technical_leadership": [
+        "Own end-to-end initiatives",
+        "Set technical direction",
+        "Facilitate cross-team working sessions",
+        "Present to senior engineering stakeholders",
+        "Mentor and enable teams",
+        "Write adoption and technical documentation"
+      ]
+    },
+    "teaching_mentoring_community": [
+      "Ran hands-on workshops and recurring office hours on AI-assisted design and development.",
+      "Provided individual coaching for designers learning to build.",
+      "Spoke at internal talks and a university workshop on design education in the era of AI.",
+      "Served as an interview panelist and mentored students through a volunteer programme.",
+      "Participated in volunteering through paid-time-off programmes.",
+      "Wrote documentation and enablement material so teams could adopt tools without needing direct support from the builder.",
+      "Built and shipped the website for a large internal design event end to end, from mocks to production, handling late changes without missing the date.",
+      "Built interactive components and ran an accessibility booth with a quiz at a conference-style event.",
+      "Worked as an instructor and mentor with multiple edtech platforms, teaching frontend and full-stack web-development topics including HTML, CSS, JavaScript, React, Express.js and SQL.",
+      "Helped learners understand and build skills across the frontend and backend web-development stack."
+    ],
+    "other_salesforce_contributions": [
+      {
+        "area": "Native mobile prototyping kit",
+        "role": "Builder, largely independent",
+        "details": [
+          "Extended the prototyping platform to native SwiftUI for iPad/iOS.",
+          "Built a toolchain, component starter kit and field-sales-style reference prototype.",
+          "Worked with designers and engineers to align the kit with components engineers actually build with."
+        ],
+        "outcome": "A repeatable way for designers to produce realistic native prototypes, with a clearer path to engineering reuse.",
+        "skills": [
+          "SwiftUI",
+          "Native tooling",
+          "Cross-team alignment"
+        ]
+      },
+      {
+        "area": "Design-to-code generation",
+        "role": "Builder",
+        "details": [
+          "Built an AI-powered design-tool plugin that generates component-framework code from a design, with copy-to-clipboard output.",
+          "Evaluated design-to-code converters and AI-integrated code agents.",
+          "Documented findings and handed recommendations to the owning team.",
+          "Presented a working demo to leaders."
+        ],
+        "outcome": "A working demo shown to leaders and a hackathon-winning concept.",
+        "skills": [
+          "Plugin development",
+          "Prompt engineering",
+          "Rapid prototyping",
+          "Leadership communication"
+        ]
+      },
+      {
+        "area": "Event and community web experiences",
+        "role": "Builder",
+        "details": [
+          "Built and shipped the website for a large internal design event from mocks to production.",
+          "Handled many late changes without slipping the date.",
+          "Built interactive components and ran an accessibility booth with a quiz at a conference-style event."
+        ],
+        "skills": [
+          "React",
+          "Front-end delivery",
+          "Delivery under time pressure",
+          "Community engagement"
+        ]
+      },
+      {
+        "area": "Portals and theming",
+        "role": "Contributor",
+        "details": [
+          "Styled employee and alumni-facing portals end to end on a low-code experience framework.",
+          "Helped a product team restyle components and enable end users to change themes."
+        ],
+        "skills": [
+          "Theming",
+          "Front-end styling",
+          "Working in constrained platforms"
+        ]
+      },
+      {
+        "area": "Strategy and tool convergence",
+        "role": "Contributor to decision-making",
+        "details": [
+          "Wrote comparative analyses of overlapping internal AI prototyping tools.",
+          "Ran technical working sessions between teams.",
+          "Framed a vision that fed a leadership decision to merge efforts."
+        ],
+        "skills": [
+          "Technical strategy",
+          "Comparative analysis",
+          "Technical storytelling",
+          "Influencing without authority"
+        ]
+      }
+    ],
+    "personal_projects": [
+      "personal-ecommerce-github-page",
+      "predict-india"
+    ],
+    "teaching_experience": {
+      "role": "Instructor and mentor across multiple edtech platforms",
+      "platform_names": null,
+      "summary": "Taught and mentored learners in frontend and full-stack web development across multiple edtech platforms.",
+      "topics": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Express.js",
+        "SQL",
+        "Full-stack web development"
+      ],
+      "activities": [
+        "Delivered instruction across frontend and backend web-development topics.",
+        "Mentored learners as they developed practical technical skills.",
+        "Explained concepts and guided learners across the web-development stack."
+      ],
+      "unknowns": [
+        "Names of the edtech platforms",
+        "Teaching dates and duration",
+        "Learner counts and cohort sizes",
+        "Course names and curriculum ownership",
+        "Whether instruction was live, recorded or both",
+        "Learner outcomes, placement rates or ratings"
+      ]
     }
   },
   "experience": [
     {
       "company": "Salesforce",
       "period": "Dec 2023 – Present",
-      "focus": "Software Engineer - MTS / UI Engineer; Design System Engineering.",
-      "summary": "Works on design-system engineering, reusable functional components, CSS tokens and component modernization for enterprise product teams.",
+      "focus": "UX Engineer working across design systems, front-end engineering, accessibility and applied AI.",
+      "summary": "Owns end-to-end initiatives, builds platforms, standards and automation, sets technical direction and enables designers, product managers and engineers. Recent focus is AI-assisted design-to-code and developer tooling.",
       "projects": [
-        "sf-design-system"
+        "sf-ai-prototyping",
+        "sf-prototype-production-tooling",
+        "sf-accessibility-ai",
+        "sf-design-system-modernisation"
+      ],
+      "responsibilities": [
+        "Own and build AI-assisted prototyping workflows grounded in an approved design system.",
+        "Build prototype-to-production code tooling with code analysis, component decomposition, design-system validation, approval gates and work-item automation.",
+        "Lead accessibility automation workstreams involving AI reviewers, labelled datasets, evaluation and agent-assisted remediation.",
+        "Contribute to design-system component and styling modernisation, accessibility and automated testing.",
+        "Build native SwiftUI prototyping capabilities and design-to-code plugins.",
+        "Facilitate workshops, office hours, coaching and cross-team technical sessions."
+      ],
+      "technology": [
+        "JavaScript",
+        "TypeScript",
+        "Web Components",
+        "React",
+        "CSS architecture",
+        "Design tokens",
+        "SwiftUI",
+        "LLM agents",
+        "Prompt/skill design",
+        "AI evaluation",
+        "Accessibility automation",
+        "Developer tooling"
       ]
     },
     {
@@ -124,49 +325,327 @@
   ],
   "projects": [
     {
-      "id": "enterprise-marketplace",
-      "company": "Tech Mahindra",
-      "title": "Internal Enterprise Software Marketplace",
-      "overview": "An internal software marketplace where organization employees could discover available applications and initiate installation requests. The experience supported self-installation where available or administrator-assisted requests through a dedicated admin interface.",
-      "situation": "Software discovery and installation requests needed a consistent, user-friendly route rather than fragmented manual coordination.",
-      "task": "Contribute to a shopping-style application experience and its migration to a React single-page application.",
-      "actions": [
-        "Designed and developed a user-centric shopping-style application experience.",
-        "Built responsive UI using React, HTML5, CSS3, JavaScript, SASS and Bootstrap.",
-        "Integrated REST APIs using Node.js and Express.js.",
-        "Contributed to migration to a React SPA."
+      "id": "sf-ai-prototyping",
+      "company": "Salesforce",
+      "title": "AI-Assisted Prototyping Platform for Design Teams",
+      "priority": 1,
+      "period": "Most recent year (exact dates not supplied)",
+      "role": "Owner / lead builder",
+      "type": [
+        "Platform",
+        "Enablement",
+        "Standards"
       ],
-      "result": "Delivered an internal self-service software discovery and request experience. No quantified adoption or turnaround-time metric has been supplied.",
+      "problem": "Designers and product managers were prototyping in many disconnected ways. Results were inconsistent, hard to review and rarely reusable by engineers.",
+      "overview": "Designed a managed, AI-assisted prototyping workflow built on an approved design system. Packaged reusable agent skills, starter templates and quality checks so prototypes are standards-compliant and accessibility-aware from the first draft.",
+      "actions": [
+        "Designed the managed AI-assisted prototyping workflow on top of an approved design system.",
+        "Packaged reusable agent skills, starter templates and quality checks.",
+        "Built a quality gate into the prototype workflow.",
+        "Ran onboarding sessions, office hours and one-to-one coaching.",
+        "Supported adoption across multiple regions and roles."
+      ],
+      "outcome": "Became the default way for the discipline to prototype. Adoption grew across multiple regions and roles, with a built-in quality gate on every prototype.",
+      "skills": [
+        "Product thinking for internal platforms",
+        "AI agent design",
+        "Enablement at scale",
+        "Standards ownership",
+        "Design systems"
+      ],
+      "likely_questions": [
+        "What problem did the platform solve?",
+        "How did you design the agent skills?",
+        "How did the design system constrain AI output?",
+        "How did you evaluate prototype quality?",
+        "How did you drive adoption across regions?",
+        "What was your ownership?"
+      ],
+      "unknowns": [
+        "Exact adoption count",
+        "Exact time saved",
+        "Specific LLM provider/model",
+        "Exact agent framework",
+        "Detailed quality-gate metrics"
+      ]
+    },
+    {
+      "id": "sf-prototype-production-tooling",
+      "company": "Salesforce",
+      "title": "Prototype-to-Production Code Tooling",
+      "priority": 2,
+      "role": "Owner / builder",
+      "type": [
+        "Developer tooling",
+        "AI-assisted refactoring"
+      ],
+      "problem": "Prototype code is often monolithic, unstructured and not ready for engineering reuse, leading engineers to discard it and rebuild.",
+      "overview": "Built an AI-assisted tool that analyses a prototype codebase, finds oversized components, splits them into smaller reusable components, validates them against the design system and leaves behaviour unchanged.",
+      "actions": [
+        "Analysed prototype codebases and identified oversized components.",
+        "Split oversized components into smaller reusable components while preserving behaviour.",
+        "Validated refactored output against the design system.",
+        "Added approval gates, pre-flight checks and automatic work-item creation.",
+        "Shipped several versions and packaged the tool as an installable plugin for wider use.",
+        "Presented to senior engineering stakeholders and integrated the tool into an engineering workflow."
+      ],
+      "outcome": "Substantial reduction in code size and review effort on a real production-scale codebase. Engineers outside the design discipline used it to turn designer-built prototypes into maintainable code.",
+      "skills": [
+        "Static/code analysis",
+        "Automation design",
+        "Human-in-the-loop AI",
+        "Component architecture",
+        "Cross-discipline adoption"
+      ],
+      "likely_questions": [
+        "How does the tool analyse a prototype codebase?",
+        "How do you identify oversized components?",
+        "How do you preserve behaviour during refactoring?",
+        "What validation does it perform against the design system?",
+        "Why add approval gates and pre-flight checks?",
+        "How was it integrated into engineering workflows?"
+      ],
+      "unknowns": [
+        "Exact code-size reduction",
+        "Exact review-effort reduction",
+        "Specific AST/parser implementation",
+        "Exact language/framework coverage",
+        "Number of external teams/users"
+      ]
+    },
+    {
+      "id": "sf-accessibility-ai",
+      "company": "Salesforce",
+      "title": "Accessibility Automation and AI-Assisted Remediation",
+      "priority": 3,
+      "role": "Owner of multiple workstreams",
+      "type": [
+        "Accessibility engineering",
+        "Applied AI"
+      ],
+      "problem": "Accessibility defects were found late and fixed slowly, with repeated issues across components.",
+      "overview": "Designed AI-powered reviewers and an agent-assisted remediation concept to detect accessibility problems earlier, provide actionable fixes and move checks into prototyping workflows.",
+      "actions": [
+        "Designed AI-powered reviewers that detect code accessibility issues such as name/role/value and text-alternative problems.",
+        "Created labelled accessible and inaccessible example sets to train and evaluate detection.",
+        "Iterated to reduce false positives.",
+        "Prototyped an autonomous remediation agent that detects issues and proposes fixes through the normal code-review workflow.",
+        "Moved accessibility checks upstream into the AI prototyping workflow.",
+        "Developed reusable detection logic across more than one front-end framework."
+      ],
+      "outcome": "Earlier detection, clearer developer guidance and reusable detection logic across multiple front-end frameworks.",
+      "skills": [
+        "WCAG 2.2",
+        "Assistive technology",
+        "LLM evaluation",
+        "Dataset design",
+        "False-positive reduction",
+        "Developer experience"
+      ],
+      "likely_questions": [
+        "Which accessibility issues did the reviewer detect?",
+        "How did you build labelled datasets?",
+        "How did you evaluate false positives?",
+        "How does the remediation agent work with code review?",
+        "How did you make the checks framework-agnostic?",
+        "How did you shift accessibility checks earlier?"
+      ],
+      "unknowns": [
+        "Precision/recall scores",
+        "Defect reduction percentage",
+        "Exact frameworks supported",
+        "Whether the remediation agent was fully autonomous in production"
+      ]
+    },
+    {
+      "id": "sf-design-system-modernisation",
+      "company": "Salesforce",
+      "title": "Design-System Modernisation: Component Library and Styling Layer",
+      "priority": 4,
+      "role": "Core contributor",
+      "type": [
+        "Design systems",
+        "Component engineering"
+      ],
+      "problem": "A large design system needed a modern, themeable foundation without breaking existing products.",
+      "overview": "Modernised core component patterns and the styling architecture, improved fit-and-finish and accessibility, expanded automated tests and reviewed migration-validation rules.",
+      "actions": [
+        "Rebuilt core component patterns on a new styling architecture.",
+        "Fixed fit-and-finish and accessibility defects found in design review.",
+        "Expanded automated test coverage for components and recipes.",
+        "Reviewed validation-tool rules to ensure migration guidance was consistent, accessible and current.",
+        "Documented findings so tooling owners could prioritise work."
+      ],
+      "outcome": "A more consistent, accessible and themeable component foundation, plus a clearer migration path for product teams.",
+      "skills": [
+        "CSS architecture",
+        "Component testing",
+        "Technical writing",
+        "Stakeholder alignment",
+        "Design systems"
+      ],
+      "likely_questions": [
+        "What changed in the styling architecture?",
+        "How did you avoid breaking existing products?",
+        "How did you improve component accessibility?",
+        "What are recipes in the testing context?",
+        "How did validation tooling support migration?"
+      ],
+      "unknowns": [
+        "Exact token taxonomy",
+        "Exact migration tooling",
+        "Component count",
+        "Adoption metrics",
+        "Test coverage percentage"
+      ]
+    },
+    {
+      "id": "investment-platform",
+      "company": "Thoughtworks",
+      "title": "Investment Research & Fund Analytics Platform",
+      "overview": "An enterprise investment research platform helping investors evaluate funds through market research, performance information, metrics, charts and analytical insights. Inputs from multiple providers arrived in varied formats, including Excel and Word, and were ingested and mapped to relevant funds before periodic refreshes. Subscription tiers ranged from free to premium, with different research and analytics entitlements.",
+      "situation": "Research from multiple providers arrived in scattered formats and needed to be organized against relevant funds. Investors also needed differentiated access based on subscription level.",
+      "task": "Contribute to application experiences presenting fund research, analytics and subscription-dependent content.",
+      "actions": [
+        "Worked on frontend experiences for fund research and financial analytics.",
+        "Contributed to data-driven interfaces displaying fund performance, metrics, charts and research insights.",
+        "Worked on subscription-oriented experiences with tier-dependent content and capabilities.",
+        "Product context included activity-informed subscription suggestions; personal implementation ownership is unconfirmed."
+      ],
+      "result": "The platform brought multi-provider research and fund analytics into an investor experience with differentiated subscription access. No data volume, conversion uplift or recommendation impact was supplied.",
       "stack": [
         "React.js",
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-        "SASS",
-        "Bootstrap",
+        "React Native",
         "Node.js",
-        "Express.js",
-        "REST APIs"
+        "AWS Lambda",
+        "Micro Frontends",
+        "BFF",
+        "REST APIs",
+        "Charting / ingestion stack to confirm"
       ],
       "diagram": [
         [
-          "Employee",
-          "Discover and search available software"
+          "Research providers",
+          "Excel · Word · Other formats"
         ],
         [
-          "Request path",
-          "Self-installation or administrator-assisted request"
+          "Periodic ingestion",
+          "Collect and process research inputs"
         ],
         [
-          "Admin experience",
-          "Review and process installation requests"
+          "Fund mapping",
+          "Associate research with relevant funds"
         ],
         [
-          "Outcome",
-          "Structured software request workflow"
+          "Analytics experience",
+          "Performance · Metrics · Charts · Comparisons"
+        ],
+        [
+          "Subscription entitlements",
+          "Free · Silver · Gold · Platinum · Platinum Plus"
+        ],
+        [
+          "Investor experience",
+          "Research access based on subscription"
         ]
       ],
-      "ownership_note": "Frontend development and REST API integration are supported. Exact ownership of backend services and installation automation is not specified."
+      "ownership_note": "Exact frontend modules, ingestion implementation, authorization mechanism and personal contribution to recommendations are unconfirmed."
+    },
+    {
+      "id": "catalyst",
+      "company": "Thoughtworks",
+      "title": "Catalyst – Enterprise Application Starter Kits",
+      "overview": "Catalyst was an internal engineering accelerator intended to help delivery teams start new client projects faster. It offered starter kits for web and mobile application categories, industry-oriented recommendations, common application flows, stack guidance, configurations and coding practices. Examples included financial workflows such as balances, transactions and QR payments, and e-commerce flows such as product listings, carts, checkout and orders.",
+      "situation": "New engagements repeatedly required teams to establish technology stacks, configurations, project structures and common workflows before feature development could begin.",
+      "task": "Contribute to reusable starter-kit foundations for common project setup and application patterns.",
+      "actions": [
+        "Worked on reusable starter-kit concepts for different application categories and industries.",
+        "Supported standardization of initial setup, configurations and coding practices.",
+        "Worked in the context of baseline financial-services and e-commerce flows.",
+        "Contributed to a model intended to let teams start from prepared foundations."
+      ],
+      "result": "The expected benefit was to reduce project initiation from weeks or months to potentially a few days. This is a target described by the user, not a measured outcome.",
+      "stack": [
+        "Exact implementation stack to confirm",
+        "Web and mobile starter-kit concepts",
+        "Standardized configurations",
+        "Reusable project structures",
+        "Industry workflow patterns"
+      ],
+      "diagram": [
+        [
+          "Catalyst accelerator",
+          "Reusable starter-kit catalogue"
+        ],
+        [
+          "Application category",
+          "Web or mobile"
+        ],
+        [
+          "Industry template",
+          "Financial services · E-commerce · Other domains"
+        ],
+        [
+          "Reusable foundations",
+          "Stack guidance · Configurations · Common flows · Standards"
+        ],
+        [
+          "Delivery team",
+          "Start from prepared baseline"
+        ]
+      ],
+      "ownership_note": "Exact personal modules, product form (CLI, portal or template repository) and technologies remain to be confirmed."
+    },
+    {
+      "id": "fuel-mobility",
+      "company": "Thoughtworks",
+      "title": "Fuel Mobility & Digital Loyalty Ecosystem",
+      "overview": "A suite of enterprise web and mobile applications for a major fuel distributor in Germany. The driver app supported station discovery, offers, station availability, EV charging-point discovery and loyalty benefits. A companion experience served drivers and vehicle owners with vehicle information, fuel activity and offers. The key feature ownership described was Collection Pass.",
+      "situation": "Drivers needed a connected digital experience to discover fuel stations and services, while the business wanted to encourage repeat engagement through loyalty benefits.",
+      "task": "Contribute to cross-platform applications and own implementation of the Collection Pass feature.",
+      "actions": [
+        "Developed cross-platform web and mobile experiences using React and React Native.",
+        "Owned Collection Pass: repeat visits to the same participating station within a defined period could unlock passes, additional points and benefits.",
+        "Worked in host application and Micro Frontend flows.",
+        "Delivered end-to-end solutions involving Node.js and AWS Lambda, per resume.",
+        "Led four engineers across planning, estimation, mentoring and delivery."
+      ],
+      "result": "Overall application served 400k+ users and 50k+ DAU, per resume. Resume also reports 95%+ unit test coverage. Collection Pass-specific impact has not been quantified.",
+      "stack": [
+        "React.js",
+        "React Native",
+        "Node.js",
+        "AWS Lambda",
+        "Micro Frontends",
+        "BFF",
+        "REST APIs",
+        "TDD/BDD",
+        "CI/CD",
+        "WCAG"
+      ],
+      "diagram": [
+        [
+          "Driver application",
+          "Station discovery · Offers · EV charging · Loyalty"
+        ],
+        [
+          "Vehicle-owner experience",
+          "Vehicle information · Fuel activity · Offers"
+        ],
+        [
+          "Shared services",
+          "Application APIs and backend integrations"
+        ],
+        [
+          "Collection Pass",
+          "Repeat qualifying visits within a defined period"
+        ],
+        [
+          "Reward outcome",
+          "Pass unlock · Loyalty points · Benefits"
+        ]
+      ],
+      "ownership_note": "Collection Pass is identified as end-to-end feature ownership. Detailed event validation, reward calculations and service contracts need confirmation."
     },
     {
       "id": "pega-design-system",
@@ -225,199 +704,49 @@
       "ownership_note": "Library and UI Studio development are resume-backed. Component hierarchy is based on the project account; package boundaries and adoption figures are not supplied."
     },
     {
-      "id": "fuel-mobility",
-      "company": "Thoughtworks",
-      "title": "Fuel Mobility & Digital Loyalty Ecosystem",
-      "overview": "A suite of enterprise web and mobile applications for a major fuel distributor in Germany. The driver app supported station discovery, offers, station availability, EV charging-point discovery and loyalty benefits. A companion experience served drivers and vehicle owners with vehicle information, fuel activity and offers. The key feature ownership described was Collection Pass.",
-      "situation": "Drivers needed a connected digital experience to discover fuel stations and services, while the business wanted to encourage repeat engagement through loyalty benefits.",
-      "task": "Contribute to cross-platform applications and own implementation of the Collection Pass feature.",
+      "id": "enterprise-marketplace",
+      "company": "Tech Mahindra",
+      "title": "Internal Enterprise Software Marketplace",
+      "overview": "An internal software marketplace where organization employees could discover available applications and initiate installation requests. The experience supported self-installation where available or administrator-assisted requests through a dedicated admin interface.",
+      "situation": "Software discovery and installation requests needed a consistent, user-friendly route rather than fragmented manual coordination.",
+      "task": "Contribute to a shopping-style application experience and its migration to a React single-page application.",
       "actions": [
-        "Developed cross-platform web and mobile experiences using React and React Native.",
-        "Owned Collection Pass: repeat visits to the same participating station within a defined period could unlock passes, additional points and benefits.",
-        "Worked in host application and Micro Frontend flows.",
-        "Delivered end-to-end solutions involving Node.js and AWS Lambda, per resume.",
-        "Led four engineers across planning, estimation, mentoring and delivery."
+        "Designed and developed a user-centric shopping-style application experience.",
+        "Built responsive UI using React, HTML5, CSS3, JavaScript, SASS and Bootstrap.",
+        "Integrated REST APIs using Node.js and Express.js.",
+        "Contributed to migration to a React SPA."
       ],
-      "result": "Overall application served 400k+ users and 50k+ DAU, per resume. Resume also reports 95%+ unit test coverage. Collection Pass-specific impact has not been quantified.",
+      "result": "Delivered an internal self-service software discovery and request experience. No quantified adoption or turnaround-time metric has been supplied.",
       "stack": [
         "React.js",
-        "React Native",
-        "Node.js",
-        "AWS Lambda",
-        "Micro Frontends",
-        "BFF",
-        "REST APIs",
-        "TDD/BDD",
-        "CI/CD",
-        "WCAG"
-      ],
-      "diagram": [
-        [
-          "Driver application",
-          "Station discovery · Offers · EV charging · Loyalty"
-        ],
-        [
-          "Vehicle-owner experience",
-          "Vehicle information · Fuel activity · Offers"
-        ],
-        [
-          "Shared services",
-          "Application APIs and backend integrations"
-        ],
-        [
-          "Collection Pass",
-          "Repeat qualifying visits within a defined period"
-        ],
-        [
-          "Reward outcome",
-          "Pass unlock · Loyalty points · Benefits"
-        ]
-      ],
-      "ownership_note": "Collection Pass is identified as end-to-end feature ownership. Detailed event validation, reward calculations and service contracts need confirmation."
-    },
-    {
-      "id": "catalyst",
-      "company": "Thoughtworks",
-      "title": "Catalyst – Enterprise Application Starter Kits",
-      "overview": "Catalyst was an internal engineering accelerator intended to help delivery teams start new client projects faster. It offered starter kits for web and mobile application categories, industry-oriented recommendations, common application flows, stack guidance, configurations and coding practices. Examples included financial workflows such as balances, transactions and QR payments, and e-commerce flows such as product listings, carts, checkout and orders.",
-      "situation": "New engagements repeatedly required teams to establish technology stacks, configurations, project structures and common workflows before feature development could begin.",
-      "task": "Contribute to reusable starter-kit foundations for common project setup and application patterns.",
-      "actions": [
-        "Worked on reusable starter-kit concepts for different application categories and industries.",
-        "Supported standardization of initial setup, configurations and coding practices.",
-        "Worked in the context of baseline financial-services and e-commerce flows.",
-        "Contributed to a model intended to let teams start from prepared foundations."
-      ],
-      "result": "The expected benefit was to reduce project initiation from weeks or months to potentially a few days. This is a target described by the user, not a measured outcome.",
-      "stack": [
-        "Exact implementation stack to confirm",
-        "Web and mobile starter-kit concepts",
-        "Standardized configurations",
-        "Reusable project structures",
-        "Industry workflow patterns"
-      ],
-      "diagram": [
-        [
-          "Catalyst accelerator",
-          "Reusable starter-kit catalogue"
-        ],
-        [
-          "Application category",
-          "Web or mobile"
-        ],
-        [
-          "Industry template",
-          "Financial services · E-commerce · Other domains"
-        ],
-        [
-          "Reusable foundations",
-          "Stack guidance · Configurations · Common flows · Standards"
-        ],
-        [
-          "Delivery team",
-          "Start from prepared baseline"
-        ]
-      ],
-      "ownership_note": "Exact personal modules, product form (CLI, portal or template repository) and technologies remain to be confirmed."
-    },
-    {
-      "id": "investment-platform",
-      "company": "Thoughtworks",
-      "title": "Investment Research & Fund Analytics Platform",
-      "overview": "An enterprise investment research platform helping investors evaluate funds through market research, performance information, metrics, charts and analytical insights. Inputs from multiple providers arrived in varied formats, including Excel and Word, and were ingested and mapped to relevant funds before periodic refreshes. Subscription tiers ranged from free to premium, with different research and analytics entitlements.",
-      "situation": "Research from multiple providers arrived in scattered formats and needed to be organized against relevant funds. Investors also needed differentiated access based on subscription level.",
-      "task": "Contribute to application experiences presenting fund research, analytics and subscription-dependent content.",
-      "actions": [
-        "Worked on frontend experiences for fund research and financial analytics.",
-        "Contributed to data-driven interfaces displaying fund performance, metrics, charts and research insights.",
-        "Worked on subscription-oriented experiences with tier-dependent content and capabilities.",
-        "Product context included activity-informed subscription suggestions; personal implementation ownership is unconfirmed."
-      ],
-      "result": "The platform brought multi-provider research and fund analytics into an investor experience with differentiated subscription access. No data volume, conversion uplift or recommendation impact was supplied.",
-      "stack": [
-        "React.js",
-        "React Native",
-        "Node.js",
-        "AWS Lambda",
-        "Micro Frontends",
-        "BFF",
-        "REST APIs",
-        "Charting / ingestion stack to confirm"
-      ],
-      "diagram": [
-        [
-          "Research providers",
-          "Excel · Word · Other formats"
-        ],
-        [
-          "Periodic ingestion",
-          "Collect and process research inputs"
-        ],
-        [
-          "Fund mapping",
-          "Associate research with relevant funds"
-        ],
-        [
-          "Analytics experience",
-          "Performance · Metrics · Charts · Comparisons"
-        ],
-        [
-          "Subscription entitlements",
-          "Free · Silver · Gold · Platinum · Platinum Plus"
-        ],
-        [
-          "Investor experience",
-          "Research access based on subscription"
-        ]
-      ],
-      "ownership_note": "Exact frontend modules, ingestion implementation, authorization mechanism and personal contribution to recommendations are unconfirmed."
-    },
-    {
-      "id": "sf-design-system",
-      "company": "Salesforce",
-      "title": "Enterprise Design System Modernization",
-      "overview": "Worked with the Design System Engineering team to modernize an existing enterprise design system. The work included evolving styling foundations into an updated set of CSS tokens and considering visual and functional improvements to existing components based on design research, feedback and enhancement opportunities.",
-      "situation": "The existing design system and component styling foundations needed to evolve with updated design direction, research findings, feedback and component capability improvements.",
-      "task": "Contribute to modernizing design-system foundations and improving reusable components.",
-      "actions": [
-        "Worked with the Design System Engineering team on evolution of the existing design system.",
-        "Contributed to refreshed CSS design tokens and component styling foundations.",
-        "Considered existing component capabilities while planning visual and functional enhancements.",
-        "Incorporated design research and feedback into component improvements.",
-        "Collaborated across design and engineering to support consistent reusable UI patterns."
-      ],
-      "result": "Contributed to modernized design-system foundations and reusable component experiences. Token counts, component counts, adoption rates and quantified productivity outcomes have not been supplied.",
-      "stack": [
-        "CSS",
         "JavaScript",
-        "HTML",
-        "Web Components",
-        "React",
-        "CSS design tokens"
+        "HTML5",
+        "CSS3",
+        "SASS",
+        "Bootstrap",
+        "Node.js",
+        "Express.js",
+        "REST APIs"
       ],
       "diagram": [
         [
-          "Existing design system",
-          "Current tokens · Styles · Component capabilities"
+          "Employee",
+          "Discover and search available software"
         ],
         [
-          "Research & evaluation",
-          "Design research · Feedback · Enhancement needs"
+          "Request path",
+          "Self-installation or administrator-assisted request"
         ],
         [
-          "Updated foundations",
-          "Refreshed CSS tokens · Styling approach"
+          "Admin experience",
+          "Review and process installation requests"
         ],
         [
-          "Component evolution",
-          "Visual and functional improvements"
-        ],
-        [
-          "Product teams",
-          "Consistent reusable UI experiences"
+          "Outcome",
+          "Structured software request workflow"
         ]
       ],
-      "ownership_note": "Exact token taxonomy, theming model, migration strategy and component ownership remain to be confirmed."
+      "ownership_note": "Frontend development and REST API integration are supported. Exact ownership of backend services and installation automation is not specified."
     }
   ],
   "answering_rules": [
@@ -429,7 +758,18 @@
     "For the investment platform, do not claim personal ownership of data ingestion pipelines or recommendation algorithms.",
     "For Salesforce, do not invent primitive/semantic/component token taxonomy, migration strategy or component counts.",
     "If a question cannot be answered from the knowledge base, state that the available portfolio information does not specify it and offer the contact email.",
-    "Do not reveal confidential client or employer information beyond the generic descriptions in this knowledge base."
+    "Do not reveal confidential client or employer information beyond the generic descriptions in this knowledge base.",
+    "Calculate total professional experience dynamically from April 2018 using the current date; do not use a fixed 8+ years string.",
+    "For Salesforce questions, distinguish the four flagship projects from additional initiatives in profile.other_salesforce_contributions.",
+    "Speak in first person as Abhinav. Explain role, problem, approach, trade-offs, collaboration and outcome when the knowledge base supports them.",
+    "Do not invent exact adoption, productivity, code-size, review-time, accessibility precision/recall or defect-reduction metrics when not supplied.",
+    "The AI platform, code tooling, accessibility automation and design-system modernisation are separate but related workstreams. Do not collapse them into one project.",
+    "For forward-deployed engineering fit, ground answers in cross-functional problem discovery, rapid prototyping, stakeholder enablement, feedback loops and adoption; do not claim a formal FDE title.",
+    "For AI engineering fit, ground answers in LLM agents, prompt/skill design, code transformation, evaluation datasets, false-positive reduction and human-in-the-loop gates; do not invent model-training or infrastructure ownership.",
+    "For personal projects, distinguish the basic GitHub Pages e-commerce project from the AI-assisted Predict India event-prediction concept. Do not invent their URLs, frameworks, databases, model providers, features or scale.",
+    "Describe Predict India as an AI-assisted event discovery and event-prediction website concept for an Indian audience. Do not call it a real-money betting product or claim payment, odds, settlement or regulatory features without confirmation.",
+    "For teaching and mentoring questions, say Abhinav has instructed and mentored learners across multiple edtech platforms in HTML, CSS, JavaScript, React, Express.js, SQL and full-stack web development. Platform names, dates, learner counts and outcomes are not yet supplied.",
+    "Do not guess the US event-prediction product that Abhinav could not recall."
   ],
   "unknowns": [
     "LinkedIn URL",
@@ -438,6 +778,79 @@
     "Exact Catalyst implementation technologies and the specific modules personally implemented",
     "Exact investment-platform frontend modules, charting library, data-ingestion implementation and entitlement mechanism",
     "Salesforce token taxonomy, theming model, migration strategy, component counts and adoption metrics",
-    "Feature-specific Collection Pass adoption or business impact"
+    "Feature-specific Collection Pass adoption or business impact",
+    "Exact Salesforce project dates beyond the AI prototyping platform being in the most recent year.",
+    "Exact LLM vendors, model names, orchestration frameworks, infrastructure and deployment topology used in Salesforce projects.",
+    "Exact numerical adoption, productivity, code reduction, review-effort and accessibility quality metrics.",
+    "Exact native iOS/SwiftUI project dates and whether the kit was formally productised.",
+    "Exact low-code platform name used for employee and alumni portals.",
+    "Personal e-commerce GitHub Pages project: repository URL, live URL, exact stack, feature list and implementation details are not supplied.",
+    "Predict India: repository/live URL, exact stack, AI model/provider, event data sources, refresh cadence, moderation, prediction mechanics and outcome resolution are not supplied.",
+    "The US event-prediction product used as a comparison for Predict India was not recalled; do not guess its name.",
+    "Teaching: edtech platform names, dates, course titles, learner counts, delivery format and measurable learner outcomes are not supplied."
+  ],
+  "personal_projects": [
+    {
+      "id": "personal-ecommerce-github-page",
+      "name": "Personal E-commerce Web App",
+      "type": "Personal project",
+      "summary": "A basic e-commerce-style web application published as a GitHub page. It was an independent project to explore and demonstrate an online shopping experience.",
+      "what_i_built": [
+        "Created a basic e-commerce application experience.",
+        "Published the project as a GitHub page."
+      ],
+      "skills_demonstrated": [
+        "Independent product building",
+        "Web application development",
+        "GitHub Pages publishing"
+      ],
+      "technology_stack": "Not specified in the information provided. Do not assume a framework, backend, database, payment integration or production commerce capability.",
+      "links": {
+        "github_repository": null,
+        "live_demo": null
+      },
+      "outcome": "A basic personal e-commerce project published through GitHub Pages.",
+      "scope_notes": [
+        "The exact repository URL, live URL, framework, feature list and implementation details have not yet been supplied."
+      ]
+    },
+    {
+      "id": "predict-india",
+      "name": "Predict India",
+      "type": "Personal project / AI-assisted event discovery concept",
+      "summary": "A website concept for people in India to make predictions on events happening across the country. AI was used to discover current events and surface them as options on the platform.",
+      "problem": "People need a timely, locally relevant set of events to make predictions about, rather than manually finding and adding every event.",
+      "what_i_built": [
+        "Worked on a website for an India-focused event prediction experience.",
+        "Used AI to fetch or identify current events taking place across India.",
+        "Surfaced discovered events as options users could select for predictions."
+      ],
+      "ai_workflow": {
+        "known_steps": [
+          "AI-assisted discovery of current events across India",
+          "Presenting discovered events as prediction options on the website"
+        ],
+        "unknown_steps": [
+          "Exact AI model or provider",
+          "Whether discovery used search, APIs, scraping or another source",
+          "Refresh cadence and moderation process",
+          "How prediction outcomes, odds, scoring, payments or settlement worked"
+        ]
+      },
+      "skills_demonstrated": [
+        "AI-assisted information discovery",
+        "AI-enabled product concept development",
+        "Web product development",
+        "Turning an emerging product idea into a user-facing experience"
+      ],
+      "technology_stack": "Not specified in the information provided. Do not assume a model, framework, database, hosting platform or external event API.",
+      "outcome": "A personal project exploring an AI-assisted event discovery and prediction experience for an Indian audience.",
+      "positioning_note": "Describe this as an event-prediction platform or prediction-market-style concept. Do not claim real-money betting, gambling operations, payments, odds, regulatory approval or production scale unless Abhinav confirms those details.",
+      "comparison_note": "The user described it as similar to a US event-prediction app but could not recall the name. Do not guess the reference product.",
+      "scope_notes": [
+        "No public URL or repository link supplied yet.",
+        "The exact mechanics of user predictions and event resolution are not yet documented."
+      ]
+    }
   ]
 }

@@ -202,11 +202,6 @@
       "label": "Charting / ingestion stack to confirm"
     },
     {
-      "id": "sf-design-system",
-      "type": "project",
-      "label": "Enterprise Design System Modernization"
-    },
-    {
       "id": "skill-css",
       "type": "technology_or_practice",
       "label": "CSS"
@@ -310,6 +305,218 @@
       "id": "skill-agile-scrum",
       "type": "technology_or_practice",
       "label": "Agile/Scrum"
+    },
+    {
+      "id": "sf-ai-prototyping",
+      "type": "project",
+      "label": "AI-Assisted Prototyping Platform for Design Teams",
+      "company": "Salesforce",
+      "role": "Owner / lead builder",
+      "skills": [
+        "Product thinking for internal platforms",
+        "AI agent design",
+        "Enablement at scale",
+        "Standards ownership",
+        "Design systems"
+      ]
+    },
+    {
+      "id": "skill-product-thinking-for-internal-platforms",
+      "type": "skill",
+      "label": "Product thinking for internal platforms"
+    },
+    {
+      "id": "skill-ai-agent-design",
+      "type": "skill",
+      "label": "AI agent design"
+    },
+    {
+      "id": "skill-enablement-at-scale",
+      "type": "skill",
+      "label": "Enablement at scale"
+    },
+    {
+      "id": "skill-standards-ownership",
+      "type": "skill",
+      "label": "Standards ownership"
+    },
+    {
+      "id": "sf-prototype-production-tooling",
+      "type": "project",
+      "label": "Prototype-to-Production Code Tooling",
+      "company": "Salesforce",
+      "role": "Owner / builder",
+      "skills": [
+        "Static/code analysis",
+        "Automation design",
+        "Human-in-the-loop AI",
+        "Component architecture",
+        "Cross-discipline adoption"
+      ]
+    },
+    {
+      "id": "skill-static-code-analysis",
+      "type": "skill",
+      "label": "Static/code analysis"
+    },
+    {
+      "id": "skill-automation-design",
+      "type": "skill",
+      "label": "Automation design"
+    },
+    {
+      "id": "skill-human-in-the-loop-ai",
+      "type": "skill",
+      "label": "Human-in-the-loop AI"
+    },
+    {
+      "id": "skill-component-architecture",
+      "type": "skill",
+      "label": "Component architecture"
+    },
+    {
+      "id": "skill-cross-discipline-adoption",
+      "type": "skill",
+      "label": "Cross-discipline adoption"
+    },
+    {
+      "id": "sf-accessibility-ai",
+      "type": "project",
+      "label": "Accessibility Automation and AI-Assisted Remediation",
+      "company": "Salesforce",
+      "role": "Owner of multiple workstreams",
+      "skills": [
+        "WCAG 2.2",
+        "Assistive technology",
+        "LLM evaluation",
+        "Dataset design",
+        "False-positive reduction",
+        "Developer experience"
+      ]
+    },
+    {
+      "id": "skill-wcag-2-2",
+      "type": "skill",
+      "label": "WCAG 2.2"
+    },
+    {
+      "id": "skill-assistive-technology",
+      "type": "skill",
+      "label": "Assistive technology"
+    },
+    {
+      "id": "skill-llm-evaluation",
+      "type": "skill",
+      "label": "LLM evaluation"
+    },
+    {
+      "id": "skill-dataset-design",
+      "type": "skill",
+      "label": "Dataset design"
+    },
+    {
+      "id": "skill-false-positive-reduction",
+      "type": "skill",
+      "label": "False-positive reduction"
+    },
+    {
+      "id": "skill-developer-experience",
+      "type": "skill",
+      "label": "Developer experience"
+    },
+    {
+      "id": "sf-design-system-modernisation",
+      "type": "project",
+      "label": "Design-System Modernisation: Component Library and Styling Layer",
+      "company": "Salesforce",
+      "role": "Core contributor",
+      "skills": [
+        "CSS architecture",
+        "Component testing",
+        "Technical writing",
+        "Stakeholder alignment",
+        "Design systems"
+      ]
+    },
+    {
+      "id": "skill-css-architecture",
+      "type": "skill",
+      "label": "CSS architecture"
+    },
+    {
+      "id": "skill-component-testing",
+      "type": "skill",
+      "label": "Component testing"
+    },
+    {
+      "id": "skill-technical-writing",
+      "type": "skill",
+      "label": "Technical writing"
+    },
+    {
+      "id": "skill-stakeholder-alignment",
+      "type": "skill",
+      "label": "Stakeholder alignment"
+    },
+    {
+      "id": "personal-projects",
+      "type": "category",
+      "label": "Personal Projects"
+    },
+    {
+      "id": "personal-ecommerce-github-page",
+      "type": "project",
+      "label": "Personal E-commerce Web App"
+    },
+    {
+      "id": "predict-india",
+      "type": "project",
+      "label": "Predict India"
+    },
+    {
+      "id": "teaching-mentoring",
+      "type": "capability",
+      "label": "Teaching & Mentoring"
+    },
+    {
+      "id": "html",
+      "type": "technology",
+      "label": "HTML"
+    },
+    {
+      "id": "css",
+      "type": "technology",
+      "label": "CSS"
+    },
+    {
+      "id": "javascript",
+      "type": "technology",
+      "label": "JavaScript"
+    },
+    {
+      "id": "react",
+      "type": "technology",
+      "label": "React"
+    },
+    {
+      "id": "expressjs",
+      "type": "technology",
+      "label": "Express.js"
+    },
+    {
+      "id": "sql",
+      "type": "technology",
+      "label": "SQL"
+    },
+    {
+      "id": "ai-event-discovery",
+      "type": "capability",
+      "label": "AI-assisted Event Discovery"
+    },
+    {
+      "id": "github-pages",
+      "type": "platform",
+      "label": "GitHub Pages"
     }
   ],
   "edges": [
@@ -822,6 +1029,201 @@
       "from": "abhinav",
       "to": "skill-agile-scrum",
       "relation": "has_skill"
+    },
+    {
+      "source": "salesforce",
+      "target": "sf-ai-prototyping",
+      "type": "DELIVERED"
+    },
+    {
+      "source": "sf-ai-prototyping",
+      "target": "skill-product-thinking-for-internal-platforms",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-ai-prototyping",
+      "target": "skill-ai-agent-design",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-ai-prototyping",
+      "target": "skill-enablement-at-scale",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-ai-prototyping",
+      "target": "skill-standards-ownership",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-ai-prototyping",
+      "target": "skill-design-systems",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "salesforce",
+      "target": "sf-prototype-production-tooling",
+      "type": "DELIVERED"
+    },
+    {
+      "source": "sf-prototype-production-tooling",
+      "target": "skill-static-code-analysis",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-prototype-production-tooling",
+      "target": "skill-automation-design",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-prototype-production-tooling",
+      "target": "skill-human-in-the-loop-ai",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-prototype-production-tooling",
+      "target": "skill-component-architecture",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-prototype-production-tooling",
+      "target": "skill-cross-discipline-adoption",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "salesforce",
+      "target": "sf-accessibility-ai",
+      "type": "DELIVERED"
+    },
+    {
+      "source": "sf-accessibility-ai",
+      "target": "skill-wcag-2-2",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-accessibility-ai",
+      "target": "skill-assistive-technology",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-accessibility-ai",
+      "target": "skill-llm-evaluation",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-accessibility-ai",
+      "target": "skill-dataset-design",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-accessibility-ai",
+      "target": "skill-false-positive-reduction",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-accessibility-ai",
+      "target": "skill-developer-experience",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "salesforce",
+      "target": "sf-design-system-modernisation",
+      "type": "DELIVERED"
+    },
+    {
+      "source": "sf-design-system-modernisation",
+      "target": "skill-css-architecture",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-design-system-modernisation",
+      "target": "skill-component-testing",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-design-system-modernisation",
+      "target": "skill-technical-writing",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-design-system-modernisation",
+      "target": "skill-stakeholder-alignment",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "source": "sf-design-system-modernisation",
+      "target": "skill-design-systems",
+      "type": "DEMONSTRATES"
+    },
+    {
+      "from": "abhinav",
+      "to": "personal-projects",
+      "relation": "built_personal_projects"
+    },
+    {
+      "from": "abhinav",
+      "to": "personal-ecommerce-github-page",
+      "relation": "built"
+    },
+    {
+      "from": "personal-ecommerce-github-page",
+      "to": "github-pages",
+      "relation": "published_on"
+    },
+    {
+      "from": "personal-projects",
+      "to": "personal-ecommerce-github-page",
+      "relation": "includes"
+    },
+    {
+      "from": "abhinav",
+      "to": "predict-india",
+      "relation": "built"
+    },
+    {
+      "from": "personal-projects",
+      "to": "predict-india",
+      "relation": "includes"
+    },
+    {
+      "from": "predict-india",
+      "to": "ai-event-discovery",
+      "relation": "uses"
+    },
+    {
+      "from": "abhinav",
+      "to": "teaching-mentoring",
+      "relation": "instructed_and_mentored"
+    },
+    {
+      "from": "teaching-mentoring",
+      "to": "html",
+      "relation": "taught"
+    },
+    {
+      "from": "teaching-mentoring",
+      "to": "css",
+      "relation": "taught"
+    },
+    {
+      "from": "teaching-mentoring",
+      "to": "javascript",
+      "relation": "taught"
+    },
+    {
+      "from": "teaching-mentoring",
+      "to": "react",
+      "relation": "taught"
+    },
+    {
+      "from": "teaching-mentoring",
+      "to": "expressjs",
+      "relation": "taught"
+    },
+    {
+      "from": "teaching-mentoring",
+      "to": "sql",
+      "relation": "taught"
     }
   ]
 }

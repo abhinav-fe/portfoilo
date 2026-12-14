@@ -25,3 +25,12 @@ Notes
 - LinkedIn and GitHub URLs were restored from the older portfolio HTML.
 - No unsupported project metrics, ownership claims or technology stacks have been added.
 - The Word case-study document is not dynamically queried by the Netlify function. The runtime knowledge-base.json is the assistant's grounding source.
+
+Portfolio update notes:
+- LinkedIn URL updated to https://www.linkedin.com/in/abhinavav23/
+- Total professional experience is calculated dynamically from April 2018 on the website and supplied to the bot at request time.
+- Salesforce has four flagship case studies; other Salesforce initiatives are grouped under AI & Innovation and Teaching, Mentoring & Community in the knowledge base.
+- Update knowledge-base.json to maintain detailed bot answers.
+
+
+Latest content update: added personal projects (Personal E-commerce Web App and Predict India), AI-assisted event discovery details, and Teaching & Mentoring experience. The knowledge base and knowledge graph include these entities. Public URLs, exact stacks, teaching platform names and outcome metrics remain marked as unknown until supplied.
